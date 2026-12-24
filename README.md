@@ -1,20 +1,19 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="rqndykss / frontend" width="100%" />
+  <img src="./assets/banner_git.jpg" alt="rqndykss / frontend" width="100%" />
   <br />
   <br />
   <img src="https://skillicons.dev/icons?i=js,git,vscode,html,css,vue&theme=dark" alt="JavaScript, Git, VS Code, HTML, CSS, Vue" />
   <br />
   <br />
-  <sub>FRONTEND ARCHIVE&nbsp;&nbsp;·&nbsp;&nbsp;BUILT IN THE VOID</sub>
 </div>
 
 ---
 
-### `01` / about
+### about
 
-A small space for frontend experiments, interfaces and things built for the web.
+frontend developer 
 
-### `02` / stack
+### stack
 
 `JavaScript` &nbsp; `HTML` &nbsp; `CSS` &nbsp; `Vue` &nbsp; `Git` &nbsp; `VS Code`
 
